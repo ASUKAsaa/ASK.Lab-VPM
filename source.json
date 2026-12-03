@@ -9,8 +9,9 @@
   "description": "ASK.Lab tools for VRChat creators.",
   "infoLink": {
     "url": "https://github.com/ASUKAsaa/ASK.Lab-VPM",
-    "text": "ASK.Lab on GitHub"
+    "text": "ASK.Lab GitHub"
   },
+  "githubRepos": [],
   "packages": [
     {
       "name": "com.asklab.avatar-optimizer",
